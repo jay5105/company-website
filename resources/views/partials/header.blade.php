@@ -1,15 +1,15 @@
 <nav class="bg-white shadow-sm z-50 relative" x-data="{ mobileOpen: false, servicesOpen: false }">
   <div class="max-w-7xl mx-auto px-4 lg:px-10">
-    <div class="flex justify-between items-center h-20">
+    <div class="flex justify-between items-center h-20 px-2">
       <!-- Logo -->
-      <a href="{{ url('/') }}" class="flex items-center space-x-3">
+      <a href="{{ url('/') }}" class="flex items-center space-x-3 mr-4">
         <img src="{{ asset('assets/images/logo.webp') }}" alt="Logo" class="h-12">
     
       </a>
 
       <!-- Hamburger - Mobile Only -->
       <div class="md:hidden">
-        <button @click="mobileOpen = !mobileOpen" class="text-gray-700 border border-gray-300 rounded-md p-2 transition duration-200">
+        <button @click="mobileOpen = !mobileOpen" class="text-gray-700 border border-gray-300 rounded-md p-3 transition duration-200 hover:bg-gray-50">
           <i class="bi bi-list text-xl" x-show="!mobileOpen"></i>
           <i class="bi bi-x text-xl" x-show="mobileOpen"></i>
         </button>

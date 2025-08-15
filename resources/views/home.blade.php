@@ -19,10 +19,11 @@
     <div class="absolute bottom-1/3 right-1/3 w-6 h-6 bg-purple-300 rounded-full opacity-25 animate-pulse"></div>
   </div>
 
-  <div class="flex flex-col lg:flex-row items-center justify-between w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 gap-8 lg:gap-12 relative z-10">
+  <div class="flex flex-col lg:flex-row items-center justify-between w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 xl:px-12 gap-8 lg:gap-12 relative z-10 custome_resposive">
 
     <!-- Left Side Text with Enhanced Styling -->
     <div id="text-section" class="w-full lg:w-1/2 space-y-6 text-center lg:text-left opacity-100 overflow-hidden relative transform transition-all duration-1000" style="transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);">
+      
       <!-- Text will be injected dynamically -->
       
       <!-- Enhanced Interactive Service Tags -->
@@ -147,8 +148,11 @@
 
     </div>
   </div>
-</section>
+  <div class="resposive">
+  </div>  
 
+</section>
+  
 <!-- Enhanced Trusted By Section -->
 <section class="bg-gradient-to-r from-white to-blue-50 py-16 px-4 relative">
   <!-- Enhanced Background Pattern -->
@@ -212,7 +216,7 @@
   const textContents = [
     // 1st Block - Software Solutions with Enhanced Styling
     `<div class="w-full text-left">
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 custome_text">
         Scale Faster with 
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600">Custom Software</span>
         <br class="hidden sm:block" />
@@ -239,7 +243,7 @@
 
     // 2nd Block - Web/App Development with Enhanced Styling
     `<div class="w-full text-left">
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 custome_text">
         Convert Clicks into 
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-pink-600">Purchases</span>
         <br class="hidden sm:block" />
@@ -263,7 +267,7 @@
 
     // 3rd Block - Digital Brand with Enhanced Styling
     `<div class="w-full text-left">
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 custome_text">
         Launch Your Digital 
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-teal-600">Brand</span>
         <br class="hidden sm:block" />
@@ -287,7 +291,7 @@
 
     // 4th Block - Tech Solutions with Enhanced Styling
     `<div class="w-full text-left">
-      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6 custome_text">
         Stay Ahead with 
         <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-600 to-red-600">Cutting-Edge</span>
         <br class="hidden sm:block" />

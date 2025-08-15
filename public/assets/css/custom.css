@@ -718,3 +718,32 @@ main {
     box-shadow: none !important;
   }
 
+/* Make reCAPTCHA responsive */
+.g-recaptcha {
+    transform: scale(0.85);
+    transform-origin: 0 0;
+}
+
+@media (min-width: 400px) {
+    .g-recaptcha {
+        transform: scale(1);
+        transform-origin: 0 0;
+    }
+}
+
+@media (max-width: 640px) {
+  .custome_text {
+    font-size: 30px !important;
+  }
+    .resposive {
+    margin-top: 13%;
+  }
+  .swiper-button-prev.absolute.top-1\/2.left-0.transform.-translate-y-1\/2.z-10 {
+  margin-left: -3%;
+}
+
+.swiper-button-next.absolute.top-1\/2.right-0.transform.-translate-y-1\/2.z-10 {
+  margin-left: 19%;
+  left: 76%;
+}
+}

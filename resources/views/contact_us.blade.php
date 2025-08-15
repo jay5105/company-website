@@ -1,6 +1,7 @@
 @extends('layouts.app')
 
 @section('content')
+
 <!-- Hero Section -->
 <section class="bg-white py-20 relative">
   <!-- Background grid (optional soft gradient or grid background) -->
@@ -69,12 +70,12 @@
 
 <section class="max-w-7xl mx-auto p-6 bg-white rounded-2xl shadow-2xl shadow-gray-300 mt-10">
 
-  <div class="grid md:grid-cols-2 gap-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
     
     <!-- Left Side: Contact Info -->
-    <div class="bg-gradient-to-b from-[#d7dceb] to-[#cdf0d7] p-8 rounded-xl">
+      <div class="order-1 md:order-1 bg-gradient-to-b from-[#d7dceb] to-[#cdf0d7] p-8 rounded-xl w-full">
       <h2 class="text-2xl font-bold text-gray-800">Contact Information</h2>
-      <p class="mt-2 text-gray-700 font-medium">Let’s Talk Business</p>
+      <p class="mt-2 text-gray-700 font-medium">Let's Talk Business</p>
       <p class="text-sm text-[#4f6a8c] mt-1">After completing the form, our team will contact you within 24 hours.</p>
       
       <!-- Phone -->
@@ -105,20 +106,28 @@
   </div>
 
   <!-- Sales & Career email block with left spacing -->
-  <div class="pl-7 mt-2">
-    <p class="text-sm text-gray-700">Sales</p>
-    <a href="mailto:info@princeitsolution.com" class="text-sm text-blue-700 hover:underline">info@princeitsolution.com</a>
+<div class="pl-7 mt-2 break-words">
+  <p class="text-sm text-gray-700">Sales</p>
+  <a href="mailto:info@princeitsolution.com" class="text-sm text-blue-700 hover:underline">
+    info@princeitsolution.com
+  </a>
 
-    <p class="text-sm mt-2 text-gray-700">Career</p>
-    <a href="mailto:hr.princeitsolution@gmail.com" class="text-sm text-blue-700 hover:underline">hr.princeitsolution@gmail.com</a>
-  </div>
+  <p class="text-sm mt-2 text-gray-700">Career</p>
+  <a href="mailto:hr.princeitsolution@gmail.com" class="text-sm text-blue-700 hover:underline">
+    hr.princeitsolution@gmail.com
+  </a>
+</div>
+
 </div>
 
     </div>
 
     <!-- Right Side: Contact Form -->
-    <form id="contactForm" class="space-y-5">
+     <form id="contactForm" class="order-2 md:order-2 space-y-5 w-full">
       @csrf
+      <!-- Hidden reCAPTCHA token input -->
+      <input type="hidden" name="g-recaptcha-response" id="g-recaptcha-response">
+      
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div>
           <label class="block text-sm font-medium text-gray-700">First Name</label>
@@ -150,6 +159,24 @@
         <label class="block text-sm font-medium text-gray-700">Message</label>
         <textarea name="message" rows="4" placeholder="Enter Your Message" class="w-full px-4 py-2 mt-1 border rounded-lg bg-gray-50 focus:outline-none focus:ring-2 focus:ring-blue-500" required></textarea>
       </div>
+
+      <!-- reCAPTCHA v2 Checkbox -->
+    <!-- reCAPTCHA v2 Checkbox -->
+    <div class="mb-4">
+      @if(config('services.recaptcha.site_key'))
+        <div class="overflow-x-auto break-words">
+          <div class="g-recaptcha" 
+              data-sitekey="{{ config('services.recaptcha.site_key') }}" 
+              data-theme="light">
+          </div>
+        </div>
+      @else
+        <div class="bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded break-words">
+          <strong>Note:</strong> reCAPTCHA is not configured. Please add RECAPTCHA_SITE_KEY to your .env file.
+        </div>
+      @endif
+    </div>
+
 
       <button type="submit" id="submitBtn" class="w-full bg-[#2f4880] text-white font-medium py-3 rounded-full hover:bg-[#24375f] transition">
         <span id="submitText">Send Message</span>
@@ -185,6 +212,9 @@
 @endsection
 
 @push('scripts')
+<!-- reCAPTCHA v2 Script -->
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     const form = document.getElementById('contactForm');
@@ -200,6 +230,18 @@ document.addEventListener('DOMContentLoaded', function() {
     form.addEventListener('submit', function(e) {
         e.preventDefault();
         
+        // Check if reCAPTCHA is configured and completed
+        const recaptchaResponse = typeof grecaptcha !== 'undefined' ? grecaptcha.getResponse() : null;
+        const siteKey = '{{ config("services.recaptcha.site_key") }}';
+        
+        if (siteKey && !recaptchaResponse) {
+            errorText.textContent = 'Please complete the reCAPTCHA verification.';
+            errorMessage.classList.remove('hidden');
+            messageContainer.classList.remove('hidden');
+            messageContainer.scrollIntoView({ behavior: 'smooth' });
+            return;
+        }
+        
         // Show loading state
         submitBtn.disabled = true;
         submitText.classList.add('hidden');
@@ -209,6 +251,11 @@ document.addEventListener('DOMContentLoaded', function() {
         messageContainer.classList.add('hidden');
         successMessage.classList.add('hidden');
         errorMessage.classList.add('hidden');
+        
+        // Set the token in the hidden input (if reCAPTCHA is configured)
+        if (recaptchaResponse) {
+            document.getElementById('g-recaptcha-response').value = recaptchaResponse;
+        }
         
         // Get form data
         const formData = new FormData(form);
@@ -230,8 +277,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 successMessage.classList.remove('hidden');
                 messageContainer.classList.remove('hidden');
                 
-                // Reset form
+                // Reset form and reCAPTCHA
                 form.reset();
+                if (typeof grecaptcha !== 'undefined') {
+                    grecaptcha.reset();
+                }
                 
                 // Scroll to message
                 messageContainer.scrollIntoView({ behavior: 'smooth' });
@@ -240,6 +290,11 @@ document.addEventListener('DOMContentLoaded', function() {
                 errorText.textContent = data.message;
                 errorMessage.classList.remove('hidden');
                 messageContainer.classList.remove('hidden');
+                
+                // Reset reCAPTCHA on error
+                if (typeof grecaptcha !== 'undefined') {
+                    grecaptcha.reset();
+                }
                 
                 // Scroll to message
                 messageContainer.scrollIntoView({ behavior: 'smooth' });
@@ -250,6 +305,12 @@ document.addEventListener('DOMContentLoaded', function() {
             errorText.textContent = 'An unexpected error occurred. Please try again.';
             errorMessage.classList.remove('hidden');
             messageContainer.classList.remove('hidden');
+            
+            // Reset reCAPTCHA on error
+            if (typeof grecaptcha !== 'undefined') {
+                grecaptcha.reset();
+            }
+            
             messageContainer.scrollIntoView({ behavior: 'smooth' });
         })
         .finally(() => {
