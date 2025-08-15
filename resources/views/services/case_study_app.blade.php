@@ -105,7 +105,7 @@
       </svg>
 
       <!-- Android Image -->
-      <img src="img/case-study-app-4.webp" alt="Android App" class="w-72 md:w-80 relative z-10">
+      <img src="{{ asset('assets/images/case-study-app-4.webp') }}" alt="Android App" class="w-72 md:w-80 relative z-10">
     </div>
 
     <!-- Text -->

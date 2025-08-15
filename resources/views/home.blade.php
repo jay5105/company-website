@@ -890,7 +890,7 @@
 
       <!-- Stat 4 -->
       <div class="flex flex-col items-center justify-center space-y-2 px-2 md:px-1 journey-stat">
-        <img src="{{ asset('assets/images/our_journey/maskgroup') }}" alt="Project Icon" class="w-10 h-10">
+        <img src="{{ asset('assets/images/our_journey/maskgroup.png') }}" alt="Project Icon" class="w-10 h-10">
         <h3 class="text-2xl font-bold text-[#2f4880] stat-number">150+</h3>
         <p class="text-sm text-[#2f4880]">Project Delivered professional</p>
       </div>
@@ -992,7 +992,7 @@
         </div>
         <h3 class="font-semibold text-lg mb-1">Chat To Support</h3>
         <p class="text-sm text-gray-600 mb-1">We are here to support.</p>
-        <a href="mailto:Support@princeitsolution.com" class="text-sm font-semibold text-black underline">
+        <a href="mailto:Support@princeitsolution.com" class="text-sm font-semibold text-black underline break-words">
           Support@princeitsolution.com
         </a>
       </div>
