@@ -884,7 +884,8 @@
         </div>
         <h3 class="font-semibold text-lg mb-1">Visit us</h3>
         <p class="text-sm text-gray-600 mb-1">Visit our office Prince IT Solution.</p>
-        <a href="#" class="text-sm font-semibold text-black underline">View On Google Map</a>
+        <!-- <a href="#" class="text-sm font-semibold text-black underline">View On Google Map</a> -->
+           <a href="https://maps.app.goo.gl/pf7otaCmp6jQwfhk8" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-black underline hover:text-blue-600 transition-colors">View On Google Map</a>
       </div>
 
       <!-- Card 3 -->
