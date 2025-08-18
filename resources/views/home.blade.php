@@ -72,6 +72,7 @@
           id="center-image"
           src="{{ asset('assets/images/1/mockup.png') }}"
           alt="Center"
+          loading="lazy"
           class="w-full h-full rounded-full object-contain transition-all duration-1000 ease-in-out opacity-100 transform hover:scale-110"
         />
       </div>
@@ -82,19 +83,19 @@
 
       <!-- Enhanced Floating Icons -->
       <div class="icon absolute w-10 h-10 sm:w-11 sm:h-11 lg:w-13 lg:h-13 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 bg-gradient-to-br from-blue-100 to-blue-200 rounded-full flex items-center justify-center shadow-xl border-2 border-white transform hover:scale-110 transition-all duration-300">
-        <img src="assets/images/iqon/iqon_1.png" alt="Icon 1" class="w-1/2 h-1/2 object-contain">
+        <img src="assets/images/iqon/iqon_1.png" alt="Icon 1" loading="lazy" class="w-1/2 h-1/2 object-contain">
       </div>
 
       <div class="icon absolute w-10 h-10 sm:w-11 sm:h-11 lg:w-13 lg:h-13 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 bg-gradient-to-br from-blue-100 to-blue-200 rounded-full flex items-center justify-center shadow-xl border-2 border-white transform hover:scale-110 transition-all duration-300">
-        <img src="assets/images/iqon/iqon_3.png" alt="Icon 2" class="w-1/2 h-1/2 object-contain">
+        <img src="assets/images/iqon/iqon_3.png" alt="Icon 2" loading="lazy" class="w-1/2 h-1/2 object-contain">
       </div>
 
       <div class="icon absolute w-10 h-10 sm:w-11 sm:h-11 lg:w-13 lg:h-13 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full flex items-center justify-center shadow-xl border-2 border-white transform hover:scale-110 transition-all duration-300">
-        <img src="assets/images/iqon/iqon_2.png" alt="Icon 3" class="w-1/2 h-1/2 object-contain">
+        <img src="assets/images/iqon/iqon_2.png" alt="Icon 3" loading="lazy" class="w-1/2 h-1/2 object-contain">
       </div>
 
       <div class="icon absolute w-10 h-10 sm:w-11 sm:h-11 lg:w-13 lg:h-13 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-30 bg-gradient-to-br from-orange-100 to-orange-200 rounded-full flex items-center justify-center shadow-xl border-2 border-white transform hover:scale-110 transition-all duration-300">
-        <img src="assets/images/iqon/iqon_4.png" alt="Icon 4" class="w-1/2 h-1/2 object-contain">
+        <img src="assets/images/iqon/iqon_4.png" alt="Icon 4" loading="lazy" class="w-1/2 h-1/2 object-contain">
       </div>
 
       <!-- Enhanced Interactive Hover Elements -->
@@ -225,20 +226,20 @@
       <p class="text-xl text-gray-600 leading-relaxed mb-8 max-w-2xl">
         From MVPs to enterprise systems, we build secure, scalable, and robust software to fuel your business growth.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="#software" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform  group overflow-hidden">
-          Build Now
-          <svg class="ml-2 w-4 h-4 transition-all duration-300 group-hover:translate-x-1 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-        <a href="#contact" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-blue-600 hover:text-blue-600 transition-all duration-300 group hover:shadow-lg overflow-hidden">
-          Learn More
-          <svg class="ml-2 w-4 h-4 transition-all duration-300 group-hover:translate-x-1 group-hover:scale-110 opacity-0 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-      </div>
+              <div class="flex flex-col sm:flex-row gap-4">
+          <a href="{{ route('services.web') }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform  group overflow-hidden">
+            Build Now
+            <svg class="ml-2 w-4 h-4 transition-all duration-300 group-hover:translate-x-1 group-hover:scale-110" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="{{ route('contact') }}" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-blue-600 hover:text-blue-600 transition-all duration-300 group hover:shadow-lg overflow-hidden">
+            Learn More
+            <svg class="ml-2 w-4 h-4 transition-all duration-300 group-hover:translate-x-1 group-hover:scale-110 opacity-0 group-hover:opacity-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+        </div>
     </div>`,
 
     // 2nd Block - Web/App Development with Enhanced Styling
@@ -252,17 +253,17 @@
       <p class="text-xl text-gray-600 leading-relaxed mb-8 max-w-2xl">
         Boost conversions effortlessly—turn clicks into purchases with our expert web and app development services!
       </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="#contact" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform overflow-hidden">
-          Consult Prince IT 
-          <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-        <a href="#services" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-purple-600 hover:text-purple-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
-          Explore Services
-        </a>
-      </div>
+              <div class="flex flex-col sm:flex-row gap-4">
+          <a href="{{ route('contact') }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-700 hover:from-purple-700 hover:to-purple-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform overflow-hidden">
+            Consult Prince IT 
+            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="{{ route('services.web') }}" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-purple-600 hover:text-purple-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
+            Explore Services
+          </a>
+        </div>
     </div>`,
 
     // 3rd Block - Digital Brand with Enhanced Styling
@@ -276,17 +277,17 @@
       <p class="text-xl text-gray-600 leading-relaxed mb-8 max-w-2xl">
         Elevate your online presence with our stunning designs and proven marketing strategies tailored to your goals.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="#services" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform overflow-hidden">
-          Explore Services
-          <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-        <a href="#portfolio" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-green-600 hover:text-green-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
-          View Portfolio
-        </a>
-      </div>
+              <div class="flex flex-col sm:flex-row gap-4">
+          <a href="{{ route('services.uiux') }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-green-600 to-green-700 hover:from-green-700 hover:to-green-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform overflow-hidden">
+            Explore Services
+            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="{{ route('services.case') }}" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-green-600 hover:text-green-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
+            View Portfolio
+          </a>
+        </div>
     </div>`,
 
     // 4th Block - Tech Solutions with Enhanced Styling
@@ -300,17 +301,17 @@
       <p class="text-xl text-gray-600 leading-relaxed mb-8 max-w-2xl">
         Future-proof your business with AI, cloud, and automation tools engineered for success and efficiency.
       </p>
-      <div class="flex flex-col sm:flex-row gap-4">
-        <a href="#technology" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-orange-600 to-orange-700 hover:from-orange-700 hover:to-orange-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform  overflow-hidden">
-          Get Started
-          <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
-          </svg>
-        </a>
-        <a href="#contact" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-orange-600 hover:text-orange-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
-          Contact Us
-        </a>
-      </div>
+              <div class="flex flex-col sm:flex-row gap-4">
+          <a href="{{ route('cloud') }}" class="inline-flex items-center px-6 py-3 bg-gradient-to-r from-orange-600 to-orange-700 hover:from-orange-700 hover:to-orange-800 text-white text-base font-bold rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform  overflow-hidden">
+            Get Started
+            <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+            </svg>
+          </a>
+          <a href="{{ route('contact') }}" class="inline-flex items-center px-6 py-3 border-2 border-gray-300 text-gray-700 text-base font-bold rounded-full hover:border-orange-600 hover:text-orange-600 transition-all duration-300 hover:shadow-lg overflow-hidden">
+            Contact Us
+          </a>
+        </div>
     </div>`
   ];
 
@@ -420,7 +421,7 @@
 
       @foreach ($logos as $logo)
         <div class="bg-white border rounded-xl p-4 flex items-center justify-center shadow-sm trusted-logo-card">
-          <img src="{{ asset('assets/images/trusted_section_image/' . $logo) }}" alt="Logo" class="max-h-10 object-contain" />
+          <img src="{{ asset('assets/images/trusted_section_image/' . $logo) }}" alt="Logo" loading="lazy" class="max-h-10 object-contain" />
         </div>
       @endforeach
 
@@ -429,7 +430,7 @@
 </section>
 
 
-<!-- Enhanced Why Prince IT Section -->
+{{-- <!-- Enhanced Why Prince IT Section -->
 <section class="py-20 bg-gradient-to-br from-white via-blue-50 to-purple-50 relative overflow-hidden">
   <!-- Background Decorative Elements -->
   <div class="absolute inset-0 pointer-events-none">
@@ -504,6 +505,60 @@
 
     </div>
   </div>
+</section> --}}
+<section class="py-10 bg-white">
+  <div class="max-w-7xl mx-auto px-4 text-left">
+    
+    <h2 class="text-3xl font-bold text-[#38547c] mb-3">
+      Why Prince IT?
+    </h2>
+    
+    <p class="text-gray-600 mb-10 max-w-3xl">
+      At Prince IT Solution, we are dedicated to providing cutting-edge software solutions that are tailored to meet your specific business needs. Our innovative approach ensures that your digital projects are handled with precision and excellence, from web development to app creation.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+      
+      @php
+        $cards = [
+          [
+            'icon' => 'idea.gif',
+            'title' => 'Qualified Experts',
+            'desc' => 'Our team of seasoned professionals brings a wealth of experience in IT consulting, development, and support. We work collaboratively to understand your needs and implement solutions that empower your business.'
+          ],
+          [
+            'icon' => 'solution.gif',
+            'title' => 'Customized Solution',
+            'desc' => 'We offer customized IT solutions that align with your unique business goals. From software development to cloud services, we ensure our offerings are designed to meet your specific requirements.'
+          ],
+          [
+            'icon' => 'coding.gif',
+            'title' => 'Cutting Edge Technology',
+            'desc' => 'We leverage the latest tools and technologies to deliver robust, secure, and scalable solutions that give your business a competitive edge.'
+          ],
+          [
+            'icon' => '24-hours-support.gif',
+            'title' => 'Ongoing Support',
+            'desc' => 'We believe in building long-term relationships. Our ongoing support ensures your systems run smoothly, so you can focus on what matters most.'
+          ]
+        ];
+      @endphp
+
+      @foreach($cards as $card)
+        <div class="px-3 why-card">
+          <div class="relative mx-auto mb-3 why-icon" style="max-height: 80px; max-width: 80px;">
+            <img src="{{ asset('assets/images/icon_background design.png') }}" alt="Icon Background" loading="lazy" class="w-full h-full object-contain scale-110" />
+            <img src="{{ asset('assets/images/' . $card['icon']) }}" alt="{{ $card['title'] }}" loading="lazy" class="absolute inset-2 w-4/5 h-4/5 object-contain rounded-full mx-auto" />
+          </div>
+          <h5 class="text-lg font-bold text-gray-800 mb-2">{{ $card['title'] }}</h5>
+          <p class="text-gray-600 text-sm">
+            {{ $card['desc'] }}
+          </p>
+        </div>
+      @endforeach
+
+    </div>
+  </div>
 </section>
 
 <section class="py-14 bg-white">
@@ -512,7 +567,7 @@
       
       <!-- Left Side: Image -->
       <div class="w-full lg:w-1/2 text-center">
-        <img src="{{ asset('assets/images/innovativeapproaches.png') }}" alt="Innovative Approaches" class="mx-auto h-auto rounded-md " />
+        <img src="{{ asset('assets/images/innovativeapproaches.png') }}" alt="Innovative Approaches" loading="lazy" class="mx-auto h-auto rounded-md " />
       </div>
       
       <!-- Right Side: Text -->
@@ -541,8 +596,9 @@
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 px-6 max-w-7xl mx-auto">
 
     <!-- Card Template -->
-    <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card">
-      <h3 class="text-lg font-semibold text-gray-800 mb-2">Web Development</h3>
+    <a href="{{ route('services.web') }}" class="block">
+      <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card cursor-pointer">
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Web Development</h3>
      <div class="relative w-[60px] h-[60px] md:w-[75px] md:h-[75px] lg:w-[95px] lg:h-[95px] mx-auto flex items-center justify-center service-icon">
   <!-- Outer circle (light background) -->
   <div class="absolute inset-0 rounded-full bg-blue-100 opacity-60"></div>
@@ -563,11 +619,13 @@
       <p class="text-sm text-gray-600 mt-2 transition-all duration-300 group-hover:line-clamp-none line-clamp-2">
         Our team of seasoned professionals builds robust and scalable websites tailored to your business goals using modern frameworks and agile methodologies.
       </p>
-    </div>
+        </div>
+      </a>
 
     <!-- UI/UX Design -->
-    <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card">
-      <h3 class="text-lg font-semibold text-gray-800 mb-2">UI/UX Design</h3>
+    <a href="{{ route('services.uiux') }}" class="block">
+      <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card cursor-pointer">
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">UI/UX Design</h3>
         <div class="relative w-[60px] h-[60px] md:w-[75px] md:h-[75px] lg:w-[95px] lg:h-[95px] mx-auto flex items-center justify-center service-icon">
           <!-- Outer circle (light background) -->
           <div class="absolute inset-0 rounded-full bg-blue-100 opacity-60"></div>
@@ -587,11 +645,13 @@
       <p class="text-sm text-gray-600 mt-2 transition-all duration-300 group-hover:line-clamp-none line-clamp-2">
         We offer customized IT solutions with a strong focus on intuitive, user-centric design experiences that elevate your product engagement and usability.
       </p>
-    </div>
+        </div>
+      </a>
 
     <!-- Digital Marketing -->
-    <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card">
-      <h3 class="text-lg font-semibold text-gray-800 mb-2">Digital Marketing</h3>
+    <a href="{{ route('marketing') }}" class="block">
+      <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card cursor-pointer">
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Digital Marketing</h3>
       <div class="relative w-[60px] h-[60px] md:w-[75px] md:h-[75px] lg:w-[95px] lg:h-[95px] mx-auto flex items-center justify-center service-icon">
   <!-- Outer circle (light background) -->
         <div class="absolute inset-0 rounded-full bg-blue-100 opacity-60"></div>
@@ -611,11 +671,13 @@
       <p class="text-sm text-gray-600 mt-2 transition-all duration-300 group-hover:line-clamp-none line-clamp-2">
         We specialize in crafting custom, responsive websites and web applications that enhance your online presence and drive customer engagement through strategic campaigns.
       </p>
-    </div>
+        </div>
+      </a>
 
     <!-- Mobile App Development -->
-    <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card">
-      <h3 class="text-lg font-semibold text-gray-800 mb-2">Mobile App Development</h3>
+    <a href="{{ route('services.app') }}" class="block">
+      <div class="bg-white rounded-2xl p-6 shadow-md transform transition-all duration-300 group hover:scale-105 overflow-hidden service-card cursor-pointer">
+        <h3 class="text-lg font-semibold text-gray-800 mb-2">Mobile App Development</h3>
         <div class="relative w-[60px] h-[60px] md:w-[75px] md:h-[75px] lg:w-[95px] lg:h-[95px] mx-auto flex items-center justify-center service-icon">
           <!-- Outer circle (light background) -->
           <div class="absolute inset-0 rounded-full bg-blue-100 opacity-60"></div>
@@ -635,7 +697,8 @@
               <p class="text-sm text-gray-600 mt-2 transition-all duration-300 group-hover:line-clamp-none line-clamp-2">
         We build scalable mobile apps with seamless UX, performance optimization, and reliable backend integrations tailored to your audience.
       </p>
-    </div>
+        </div>
+      </a>
 
   </div>
 </section>
@@ -648,6 +711,7 @@
       <img 
         src="{{ asset('/assets/images/company-overview.webp') }}" 
         alt="Enterprise Software Company" 
+        loading="lazy"
         class="w-full max-w-md mx-auto md:mx-0 rounded-lg shadow-md"
       >
     </div>
@@ -713,7 +777,7 @@
           <div class="absolute top-4 right-4 w-10 h-10 bg-gray-100 border-2 border-white rounded-full flex items-center justify-center font-bold text-[#2f4880]">
             {{ $index + 1 }}
           </div>
-          <img src="{{ asset($step['icon']) }}" alt="{{ $step['title'] }} Icon" class="w-10 h-10 mb-4 approach-icon" />
+          <img src="{{ asset($step['icon']) }}" alt="{{ $step['title'] }} Icon" loading="lazy" class="w-10 h-10 mb-4 approach-icon" />
           <h4 class="text-lg font-semibold text-[#2f4880] mb-2">{{ $step['title'] }}</h4>
           <p class="text-gray-600 text-sm">
             {{ $step['desc'] }}
@@ -762,6 +826,7 @@
               <img 
                 src="{{ asset('assets/images/' . $industry['img']) }}" 
                 alt="{{ $industry['label'] }}" 
+                loading="lazy"
                 class="w-full h-56 object-cover group-hover:scale-105 transition-transform duration-300 industry-icon" 
               />
               <div class="absolute bottom-0 left-0 w-full bg-[#000000]/20 backdrop-blur-md p-2.5 text-white rounded-b-xl flex justify-start items-center">
@@ -806,7 +871,7 @@
   <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 max-w-6xl mx-auto">
     <template x-for="tech in filteredTechnologies" :key="tech.name">
       <div class="p-6 border rounded-xl bg-white shadow-sm">
-        <img :src="tech.image" :alt="tech.name" class="h-12 mx-auto mb-3" />
+        <img :src="tech.image" :alt="tech.name" loading="lazy" class="h-12 mx-auto mb-3" />
         <p class="font-medium text-gray-800" x-text="tech.name"></p>
       </div>
     </template>
@@ -873,28 +938,28 @@
 
       <!-- Stat 1 -->
       <div class="flex flex-col items-center justify-center space-y-2 journey-stat">
-        <img src="{{ asset('assets/images/our_journey/group-1.png') }}" alt="Years Icon" class="w-10 h-10">
+        <img src="{{ asset('assets/images/our_journey/group-1.png') }}" alt="Years Icon" loading="lazy" class="w-10 h-10">
         <h3 class="text-2xl font-bold text-[#2f4880] stat-number">2+</h3>
         <p class="text-sm text-[#2f4880]">Years of Excellence</p>
       </div>
 
       <!-- Stat 2 -->
       <div class="flex flex-col items-center justify-center space-y-2 journey-stat">
-        <img src="{{ asset('assets/images/our_journey/group-2.png') }}" alt="IT Icon" class="w-10 h-10">
+        <img src="{{ asset('assets/images/our_journey/group-2.png') }}" alt="IT Icon" loading="lazy" class="w-10 h-10">
         <h3 class="text-2xl font-bold text-[#2f4880] stat-number">10+</h3>
         <p class="text-sm text-[#2f4880]">IT Expert</p>
       </div>
 
       <!-- Stat 3 -->
       <div class="flex flex-col items-center justify-center space-y-2 journey-stat">
-        <img src="{{ asset('assets/images/our_journey/group-3.png') }}" alt="Happy Clients Icon" class="w-10 h-10">
+        <img src="{{ asset('assets/images/our_journey/group-3.png') }}" alt="Happy Clients Icon" loading="lazy" class="w-10 h-10">
         <h3 class="text-2xl font-bold text-[#2f4880] stat-number">100+</h3>
         <p class="text-sm text-[#2f4880]">Happy Clients</p>
       </div>
 
       <!-- Stat 4 -->
       <div class="flex flex-col items-center justify-center space-y-2 px-2 md:px-1 journey-stat">
-        <img src="{{ asset('assets/images/our_journey/maskgroup.png') }}" alt="Project Icon" class="w-10 h-10">
+        <img src="{{ asset('assets/images/our_journey/maskgroup.png') }}" alt="Project Icon" loading="lazy" class="w-10 h-10">
         <h3 class="text-2xl font-bold text-[#2f4880] stat-number">150+</h3>
         <p class="text-sm text-[#2f4880]">Project Delivered professional</p>
       </div>
@@ -919,7 +984,7 @@
         <!-- Slide 1 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6 testimonial-card">
-            <img src="{{ asset('assets/images/client/images_1.jpeg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/images_1.jpeg') }}" alt="Client" loading="lazy" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
             <p class="text-gray-800 max-w-2xl">
               Great developer and understanding and very honest person to work with, he will make sure you are happy before taking your money. Worth giving a try to this man, would work again.
             </p>
@@ -933,7 +998,7 @@
         <!-- Slide 2 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6 testimonial-card">
-            <img src="{{ asset('assets/images/client/images_2.jpeg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/images_2.jpeg') }}" alt="Client" loading="lazy" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
             <p class="text-gray-800 max-w-2xl">
               A wonderful experience! Super professional and kind. Always delivers on time. Would recommend to anyone needing quality work.
             </p>
@@ -947,7 +1012,7 @@
         <!-- Slide 3 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6 testimonial-card">
-            <img src="{{ asset('assets/images/client/testimonial-2.jpg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/testimonial-2.jpg') }}" alt="Client" loading="lazy" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
             <p class="text-gray-800 max-w-2xl">
               Very supportive and always available to help. Delivered on time and went the extra mile.
             </p>
@@ -961,10 +1026,10 @@
 
       <!-- Custom Arrows -->
       <div class="swiper-button-prev absolute top-1/2 left-0 transform -translate-y-1/2 z-10">
-        <img src="{{ asset('assets/images/ourclient/arrow-left.svg') }}" alt="Prev" class="h-10 w-10 ml-4 opacity-100 hover:opacity-100 transition duration-300">
+        <img src="{{ asset('assets/images/ourclient/arrow-left.svg') }}" alt="Prev" loading="lazy" class="h-10 w-10 ml-4 opacity-100 hover:opacity-100 transition duration-300">
       </div>
       <div class="swiper-button-next absolute top-1/2 right-0 transform -translate-y-1/2 z-10">
-        <img src="{{ asset('assets/images/ourclient/arrow-right.svg') }}" alt="Next" class="h-10 w-10 mr-4 opacity-100 hover:opacity-100 transition duration-300">
+        <img src="{{ asset('assets/images/ourclient/arrow-right.svg') }}" alt="Next" loading="lazy" class="h-10 w-10 mr-4 opacity-100 hover:opacity-100 transition duration-300">
       </div>
 
       <!-- Pagination Dots -->

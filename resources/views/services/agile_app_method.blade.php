@@ -8,7 +8,7 @@
     
       <!-- Left Image -->
   <div class="w-full md:w-1/2">
-    <img src="{{ asset('assets/images/app-agile.webp') }}" alt="Enterprise Software Company" class="w-full max-w-md mx-auto md:mx-0">
+    <img src="{{ asset('assets/images/app-agile.webp') }}?v={{ filemtime(public_path('assets/images/app-agile.webp')) }}" alt="Enterprise Software Company" class="w-full max-w-md mx-auto md:mx-0" loading="lazy" decoding="async">
   </div>
 
 
@@ -67,7 +67,7 @@
           <div class="absolute top-4 right-4 w-10 h-10 bg-gray-100 border-2 border-white rounded-full flex items-center justify-center font-bold text-[#2f4880]">
             {{ $index + 1 }}
           </div>
-          <img src="{{ asset($images[$index]) }}" alt="Icon" class="w-10 h-10 mb-2" />
+          <img src="{{ asset($images[$index]) }}?v={{ filemtime(public_path($images[$index])) }}" alt="Icon" class="w-10 h-10 mb-2" loading="lazy" decoding="async" />
           <h4 class="text-lg font-semibold text-[#2f4880] mb-2">{{ $title }}</h4>
           <p class="text-gray-600 text-sm">
             {{ $descriptions[$index] }}

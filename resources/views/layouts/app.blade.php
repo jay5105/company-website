@@ -35,6 +35,8 @@
     <meta name="twitter:description" content="IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting." />
     <meta name="twitter:image" content="https://princeitsolution.com/assets/images/prince_it_solution.png" />
     
+    @yield('meta')
+    
     <!-- Favicon Links -->
     <link rel="apple-touch-icon" sizes="57x57" href="/assets/images/favicon/apple-icon-57x57.png">
     <link rel="apple-touch-icon" sizes="60x60" href="/assets/images/favicon/apple-icon-60x60.png">
@@ -76,7 +78,10 @@
     <script src="https://unpkg.com/swiper@10/swiper-bundle.min.js"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}">
+
+    <link rel="stylesheet" href="{{ asset('assets/css/custom.css') }}?v={{ filemtime(public_path('assets/css/custom.css')) }}">
+<link rel="stylesheet" href="{{ asset('assets/css/image-optimization.css') }}?v={{ filemtime(public_path('assets/css/image-optimization.css')) }}">
+
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -98,6 +103,54 @@
     <script src="{{ asset('assets/js/main.js') }}"></script>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="{{ asset('assets/js/script.js') }}"></script>
+    <script src="{{ asset('assets/js/image-optimizer.js') }}"></script>
+    
+    <!-- Image Lazy Loading and Optimization Script -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Lazy loading for images
+        const images = document.querySelectorAll('img[data-src]');
+        
+        const imageObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.src = img.dataset.src;
+                    img.classList.remove('lazy');
+                    imageObserver.unobserve(img);
+                }
+            });
+        });
+        
+        images.forEach(img => imageObserver.observe(img));
+        
+        // Add loading="lazy" to all images that don't have it
+        const allImages = document.querySelectorAll('img:not([loading])');
+        allImages.forEach(img => {
+            if (!img.hasAttribute('loading')) {
+                img.setAttribute('loading', 'lazy');
+            }
+            if (!img.hasAttribute('decoding')) {
+                img.setAttribute('decoding', 'async');
+            }
+        });
+        
+        // Preload critical images
+        const criticalImages = [
+            '{{ asset("assets/images/logo.webp") }}',
+            '{{ asset("assets/images/1/mockup.png") }}'
+        ];
+        
+        criticalImages.forEach(src => {
+            const link = document.createElement('link');
+            link.rel = 'preload';
+            link.as = 'image';
+            link.href = src;
+            document.head.appendChild(link);
+        });
+    });
+    </script>
+    
     @stack('scripts')
 </body>
 </html>

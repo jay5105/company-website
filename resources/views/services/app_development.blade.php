@@ -16,8 +16,8 @@
     </div>
 
     <!-- Laptop Image (on top of circle) -->
-   <img src="{{ asset('assets/images/3/mockup.png') }}" alt="Laptop" 
-     class="relative z-10 w-64 sm:w-72 md:w-80 lg:w-[400px]">
+   <img src="{{ asset('assets/images/3/mockup.png') }}?v={{ filemtime(public_path('assets/images/3/mockup.png')) }}" alt="Laptop" 
+     class="relative z-10 w-64 sm:w-72 md:w-80 lg:w-[400px]" loading="lazy" decoding="async">
 
     <!-- +++ Decoration at bottom-left -->
     <div class="absolute -bottom-1">
@@ -70,7 +70,7 @@
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 text-center">
-        <img src="{{ asset('assets/images/app-service-2.webp') }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" />
+        <img src="{{ asset('assets/images/app-service-2.webp') }}?v={{ filemtime(public_path('assets/images/app-service-2.webp')) }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
@@ -78,7 +78,7 @@
   <!-- UI / UX Design -->
     <div class="max-w-7xl mx-auto px-4 py-12 md:flex md:items-center md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 text-center">
-       <img src="{{ asset('assets/images/app-service-3.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" />
+       <img src="{{ asset('assets/images/app-service-3.webp') }}?v={{ filemtime(public_path('assets/images/app-service-3.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -101,14 +101,14 @@
           </p>
         </div>
         <div class="md:w-1/2 mt-8 md:mt-0 text-center">
-          <img src="{{ asset('assets/images/app-service-4.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" />
+          <img src="{{ asset('assets/images/app-service-4.webp') }}?v={{ filemtime(public_path('assets/images/app-service-4.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
         </div>
       </div>
     </div>
 
     <div class="max-w-7xl mx-auto px-4 py-12 md:flex md:items-center md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 text-center">
-        <img src="{{ asset('assets/images/app-service-5.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" />
+        <img src="{{ asset('assets/images/app-service-5.webp') }}?v={{ filemtime(public_path('assets/images/app-service-5.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">

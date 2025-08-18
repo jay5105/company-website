@@ -33,7 +33,7 @@
       </svg>
 
       <!-- iOS Image -->
-    <img src="{{ asset('assets/images/case-study-app-1.webp') }}" alt="iOS App" class="w-72 md:w-80 relative z-10">
+    <img src="{{ asset('assets/images/case-study-app-1.webp') }}?v={{ filemtime(public_path('assets/images/case-study-app-1.webp')) }}" alt="iOS App" class="w-72 md:w-80 relative z-10" loading="lazy" decoding="async">
 
     </div>
   </div>
@@ -52,7 +52,7 @@
       </svg>
 
       <!-- Android Image -->
-      <img src="{{ asset('assets/images/case-study-app-2.webp') }}" alt="Android App" class="w-72 md:w-80 relative z-10">
+      <img src="{{ asset('assets/images/case-study-app-2.webp') }}?v={{ filemtime(public_path('assets/images/case-study-app-2.webp')) }}" alt="Android App" class="w-72 md:w-80 relative z-10" loading="lazy" decoding="async">
     </div>
 
     <!-- Text -->
@@ -87,7 +87,7 @@
       </svg>
 
       <!-- iOS Image -->
-      <img src="{{ asset('assets/images/case-study-app-3.webp') }}" alt="iOS App" class="w-72 md:w-80 relative z-10">
+      <img src="{{ asset('assets/images/case-study-app-3.webp') }}?v={{ filemtime(public_path('assets/images/case-study-app-3.webp')) }}" alt="iOS App" class="w-72 md:w-80 relative z-10" loading="lazy" decoding="async">
     </div>
   </div>
 
@@ -105,7 +105,7 @@
       </svg>
 
       <!-- Android Image -->
-      <img src="{{ asset('assets/images/case-study-app-4.webp') }}" alt="Android App" class="w-72 md:w-80 relative z-10">
+      <img src="{{ asset('assets/images/case-study-app-4.webp') }}?v={{ filemtime(public_path('assets/images/case-study-app-4.webp')) }}" alt="Android App" class="w-72 md:w-80 relative z-10" loading="lazy" decoding="async">
     </div>
 
     <!-- Text -->

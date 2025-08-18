@@ -13,7 +13,7 @@
 
     <!-- Image Right -->
     <div>
-      <img src="{{ asset('assets/images/cloud_devops/cloud_consulting.png') }}" alt="Maintenance Diagram" class="w-full h-auto object-contain" />
+      <img src="{{ asset('assets/images/cloud_devops/cloud_consulting.png') }}?v={{ filemtime(public_path('assets/images/cloud_devops/cloud_consulting.png')) }}" alt="Maintenance Diagram" class="w-full h-auto object-contain" loading="lazy" decoding="async" />
     </div>
   </div>
 </section>
@@ -22,7 +22,7 @@
   <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-y-8 gap-x-12 items-center">
     <!-- Image Left -->
     <div class="hidden md:block">
-      <img src="{{ asset('assets/images/cloud_devops/DevOps.png') }}" alt="Cloud Consulting Diagram" class="w-full h-auto object-contain" />
+      <img src="{{ asset('assets/images/cloud_devops/DevOps.png') }}?v={{ filemtime(public_path('assets/images/cloud_devops/DevOps.png')) }}" alt="Cloud Consulting Diagram" class="w-full h-auto object-contain" loading="lazy" decoding="async" />
     </div>
 
     <!-- Text Right -->
@@ -63,7 +63,7 @@
 
     <!-- Image Mobile -->
     <div class="block md:hidden">
-      <img src="{{ asset('assets/images/cloud_devops/DevOps.png') }}" alt="Cloud Consulting Diagram" class="w-full h-auto object-contain" />
+      <img src="{{ asset('assets/images/cloud_devops/DevOps.png') }}?v={{ filemtime(public_path('assets/images/cloud_devops/DevOps.png')) }}" alt="Cloud Consulting Diagram" class="w-full h-auto object-contain" loading="lazy" decoding="async" />
     </div>
   </div>
 </section>

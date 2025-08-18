@@ -10,7 +10,7 @@
   <div class="relative max-w-7xl mx-auto px-4 text-center">
     <!-- Icon -->
     <div class="mb-4">
-      <img src="{{ asset('assets/images/logo_-removebg-preview.png') }}" alt="Lotus Icon" class="mx-auto w-10 h-10">
+      <img src="{{ asset('assets/images/logo_-removebg-preview.png') }}?v={{ filemtime(public_path('assets/images/logo_-removebg-preview.png')) }}" alt="Lotus Icon" class="mx-auto w-10 h-10" loading="eager" decoding="async">
     </div>
 
     <!-- Heading -->
@@ -32,7 +32,7 @@
   <!-- Chat Card -->
   <div class="bg-white rounded-xl shadow-md p-6 text-left border border-gray-200 hover:shadow-lg transition">
     <div class="flex items-center justify-center w-12 h-12 rounded-full border border-gray-300 mb-4">
-      <img src="{{ asset('assets/images/contact/Chat.png') }}" alt="Chat Icon" class="w-6 h-6">
+      <img src="{{ asset('assets/images/contact/Chat.png') }}?v={{ filemtime(public_path('assets/images/contact/Chat.png')) }}" alt="Chat Icon" class="w-6 h-6" loading="lazy" decoding="async">
     </div>
     <h3 class="text-lg font-semibold text-gray-800">Chat To Support</h3>
     <p class="text-gray-500 text-sm mt-1">We are here to support.</p>
@@ -44,17 +44,17 @@
   <!-- Visit Card -->
   <div class="bg-white rounded-xl shadow-md p-6 text-left border border-gray-200 hover:shadow-lg transition">
     <div class="flex items-center justify-center w-12 h-12 rounded-full border border-gray-300 mb-4">
-      <img src="{{ asset('assets/images/contact/Location.png') }}" alt="Location Icon" class="w-6 h-6">
+      <img src="{{ asset('assets/images/contact/Location.png') }}?v={{ filemtime(public_path('assets/images/contact/Location.png')) }}" alt="Location Icon" class="w-6 h-6" loading="lazy" decoding="async">
     </div>
     <h3 class="text-lg font-semibold text-gray-800">Visit us</h3>
     <p class="text-gray-500 text-sm mt-1">Visit our office Prince IT Solution.</p>
-    <a href="#" class="text-sm font-semibold text-black underline">View On Google Map</a>
+    <a href="https://maps.app.goo.gl/pf7otaCmp6jQwfhk8" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-black underline hover:text-blue-600 transition-colors">View On Google Map</a>
   </div>
 
   <!-- Call Card -->
   <div class="bg-white rounded-xl shadow-md p-6 text-left border border-gray-200 hover:shadow-lg transition">
     <div class="flex items-center justify-center w-12 h-12 rounded-full border border-gray-300 mb-4">
-      <img src="{{ asset('assets/images/contact/Contact.png') }}" alt="Call Icon" class="w-6 h-6">
+      <img src="{{ asset('assets/images/contact/Contact.png') }}?v={{ filemtime(public_path('assets/images/contact/Contact.png')) }}" alt="Call Icon" class="w-6 h-6" loading="lazy" decoding="async">
     </div>
     <h3 class="text-lg font-semibold text-gray-800">Call us</h3>
     <p class="text-gray-500 text-sm mt-1">Mon–Fri from 9am to 6pm.</p>
@@ -196,7 +196,7 @@
   </div>
 </section>
 
-<section class="bg-white py-16">
+<section id="map-section" class="bg-white py-16">
   <div class="max-w-7xl mx-auto px-4">
     <div class="overflow-hidden rounded-2xl border border-black">
       <iframe

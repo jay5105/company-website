@@ -7,7 +7,7 @@
     
     <div class="relative w-fit mx-auto">
       <!-- Laptop Image -->
-      <img src="{{ asset('assets/images/digital_marketing/digital_marketing.png') }}" alt="Laptop" 
+      <img src="{{ asset('assets/images/digital_marketing/digital_marketing.png') }}?v={{ filemtime(public_path('assets/images/digital_marketing/digital_marketing.png')) }}" alt="Laptop" loading="lazy" decoding="async" 
            class="relative z-10 w-64 sm:w-72 md:w-80 lg:w-[500px]">
     </div>
 
@@ -46,7 +46,7 @@
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 text-center">
-        <img src="{{ asset('assets/images/digital_marketing/marketing-2.webp') }}" alt="Custom Website" class="mx-auto w-[70%] rounded-lg" />
+        <img src="{{ asset('assets/images/digital_marketing/marketing-2.webp') }}?v={{ filemtime(public_path('assets/images/digital_marketing/marketing-2.webp')) }}" alt="Custom Website" class="mx-auto w-[70%] rounded-lg" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
@@ -54,7 +54,7 @@
   <!-- Social Media Marketing -->
   <div class="max-w-7xl mx-auto px-4 py-12 md:flex md:items-center md:justify-between gap-8 text-left">
     <div class="md:w-1/2 mb-8 md:mb-0 text-center">
-      <img src="{{ asset('assets/images/digital_marketing/marketing-3.webp') }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" />
+      <img src="{{ asset('assets/images/digital_marketing/marketing-3.webp') }}?v={{ filemtime(public_path('assets/images/digital_marketing/marketing-3.webp')) }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
     </div>
     <div class="md:w-1/2">
       <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -78,7 +78,7 @@
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 text-center">
-        <img src="{{ asset('assets/images/digital_marketing/marketing-4.webp') }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" />
+        <img src="{{ asset('assets/images/digital_marketing/marketing-4.webp') }}?v={{ filemtime(public_path('assets/images/digital_marketing/marketing-4.webp')) }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
@@ -86,7 +86,7 @@
   <!-- Search Engine Optimization -->
   <div class="max-w-7xl mx-auto px-4 py-12 md:flex md:items-center md:justify-between gap-8 text-left">
     <div class="md:w-1/2 mb-8 md:mb-0 text-center">
-      <img src="{{ asset('assets/images/digital_marketing/testing.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" />
+      <img src="{{ asset('assets/images/digital_marketing/testing.webp') }}?v={{ filemtime(public_path('assets/images/digital_marketing/testing.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg" loading="lazy" decoding="async" />
     </div>
     <div class="md:w-1/2">
       <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">

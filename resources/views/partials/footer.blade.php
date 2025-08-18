@@ -3,18 +3,18 @@
 
     <!-- Left Contact Info -->
  <div class="md:col-span-2">
-  <img src="{{ asset('assets/images/logo.webp') }}" alt="Logo" class="h-10 mb-4">
+  <img src="{{ asset('assets/images/logo.webp') }}?v={{ filemtime(public_path('assets/images/logo.webp')) }}" alt="Logo" class="h-10 mb-4" loading="lazy" decoding="async">
   <h3 class="font-semibold mb-4 text-gray-800">Get into Touch</h3>
 
   <!-- Phone -->
   <div class="flex items-start gap-2 mb-3">
-    <img src="{{ asset('assets/images/footer_contact_icons/call-calling.png') }}" alt="Call" class="w-5 h-5 mt-1">
+    <img src="{{ asset('assets/images/footer_contact_icons/call-calling.png') }}?v={{ filemtime(public_path('assets/images/footer_contact_icons/call-calling.png')) }}" alt="Call" class="w-5 h-5 mt-1" loading="lazy" decoding="async">
     <span>+91 90237 96107</span>
   </div>
 
   <!-- Address -->
   <div class="flex items-start gap-2 mb-3">
-    <img src="{{ asset('assets/images/footer_contact_icons/location.png') }}" alt="Location" class="w-5 h-5 mt-1">
+    <img src="{{ asset('assets/images/footer_contact_icons/location.png') }}?v={{ filemtime(public_path('assets/images/footer_contact_icons/location.png')) }}" alt="Location" class="w-5 h-5 mt-1" loading="lazy" decoding="async">
     <span>
       <strong>Address:</strong> 325, Silver Trade Center, VIP Cir, near oxygen garden, Mota Varachha, Surat, Gujarat 394105
     </span>
@@ -22,7 +22,7 @@
 
   <!-- Email -->
   <div class="flex items-start gap-2">
-    <img src="{{ asset('assets/images/footer_contact_icons/sms.png') }}" alt="Email" class="w-5 h-5 mt-1">
+    <img src="{{ asset('assets/images/footer_contact_icons/sms.png') }}?v={{ filemtime(public_path('assets/images/footer_contact_icons/sms.png')) }}" alt="Email" class="w-5 h-5 mt-1" loading="lazy" decoding="async">
     <div>
       <strong>Email US</strong><br>
       <a href="mailto:info@princeitsolution.com" class="hover:underline">info@princeitsolution.com</a><br>
@@ -122,9 +122,9 @@
       <div>
         <h4 class="font-semibold mb-4">Other Link</h4>
         <ul class="space-y-2">
-          <li><a href="https://www.upwork.com/freelancers/~yourprofile" target="_blank" class="hover:text-blue-700">Upwork Profile</a></li>
+          <li><a href="https://www.upwork.com/agencies/1805839090384588800" target="_blank" class="hover:text-blue-700">Upwork Profile</a></li>
           <li><a href="https://www.linkedin.com/company/prince-it-solution-pvt" target="_blank" class="hover:text-blue-700">LinkedIn Profile</a></li>
-          <li><a href="https://freelancer.com/u/yourprofile" target="_blank" class="hover:text-blue-700">Freelance Profile</a></li>
+          {{-- <li><a href="https://freelancer.com/u/yourprofile" target="_blank" class="hover:text-blue-700">Freelance Profile</a></li> --}}
         </ul>
       </div>
     </div>
@@ -142,8 +142,8 @@
       <a href="https://x.com/Prince_IT_Sol" target="_blank"><i class="bi bi-twitter"></i></a>
       <a href="https://www.instagram.com/princeit_solution" target="_blank"><i class="bi bi-instagram"></i></a>
       <a href="https://www.linkedin.com/company/prince-it-solution-pvt" target="_blank"><i class="bi bi-linkedin"></i></a>
-      <a href="https://behance.net/yourprofile" target="_blank"><i class="bi bi-behance"></i></a>
-      <a href="https://github.com/yourprofile" target="_blank"><i class="bi bi-github"></i></a>
+      {{-- <a href="https://behance.net/yourprofile" target="_blank"><i class="bi bi-behance"></i></a> --}}
+      <a href="https://github.com/Prince-IT-Solution" target="_blank"><i class="bi bi-github"></i></a>
     </div>
   </div>
 </footer>

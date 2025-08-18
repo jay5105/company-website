@@ -15,7 +15,7 @@
 
     <!-- Diagram + Labels -->
     <div class="relative w-full h-[400px]">
-      <img src="{{ asset('assets/images/support_maintenance/maintenance_support.png') }}" alt="Maintenance Diagram" class="absolute inset-0 w-full h-full object-contain pointer-events-none z-0" />
+      <img src="{{ asset('assets/images/support_maintenance/maintenance_support.png') }}?v={{ filemtime(public_path('assets/images/support_maintenance/maintenance_support.png')) }}" alt="Maintenance Diagram" class="absolute inset-0 w-full h-full object-contain pointer-events-none z-0" loading="lazy" decoding="async" />
     </div>
   </div>
 </section>
@@ -34,7 +34,7 @@
   <div class="bg-[#eef3f8] py-12">
     <div class="max-w-7xl mx-auto px-4 md:flex md:items-stretch md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/support_maintenance/service-2.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/support_maintenance/service-2.webp') }}?v={{ filemtime(public_path('assets/images/support_maintenance/service-2.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2 flex flex-col justify-center h-full">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -60,9 +60,9 @@
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 flex items-center justify-center h-full text-center">
         <div class="flex justify-center gap-4 w-full">
-          <img src="{{ asset('assets/images/support_maintenance/padlock.gif') }}" alt="Padlock" class="w-[25%] object-contain max-h-32 rounded-lg" />
-          <img src="{{ asset('assets/images/support_maintenance/folder.gif') }}" alt="Folder" class="w-[25%] object-contain max-h-32 rounded-lg" />
-          <img src="{{ asset('assets/images/support_maintenance/durability.gif') }}" alt="Durability" class="w-[25%] object-contain max-h-32 rounded-lg" />
+          <img src="{{ asset('assets/images/support_maintenance/padlock.gif') }}?v={{ filemtime(public_path('assets/images/support_maintenance/padlock.gif')) }}" alt="Padlock" class="w-[25%] object-contain max-h-32 rounded-lg" loading="lazy" decoding="async" />
+          <img src="{{ asset('assets/images/support_maintenance/folder.gif') }}?v={{ filemtime(public_path('assets/images/support_maintenance/folder.gif')) }}" alt="Folder" class="w-[25%] object-contain max-h-32 rounded-lg" loading="lazy" decoding="async" />
+          <img src="{{ asset('assets/images/support_maintenance/durability.gif') }}?v={{ filemtime(public_path('assets/images/support_maintenance/durability.gif')) }}" alt="Durability" class="w-[25%] object-contain max-h-32 rounded-lg" loading="lazy" decoding="async" />
         </div>
       </div>
     </div>
@@ -72,7 +72,7 @@
   <div class="bg-[#eef3f8] py-12">
     <div class="max-w-7xl mx-auto px-4 md:flex md:items-stretch md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/support_maintenance/service-3.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/support_maintenance/service-3.webp') }}?v={{ filemtime(public_path('assets/images/support_maintenance/service-3.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2 flex flex-col justify-center h-full">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -97,7 +97,7 @@
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/support_maintenance/service-4.webp') }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/support_maintenance/service-4.webp') }}?v={{ filemtime(public_path('assets/images/support_maintenance/service-4.webp')) }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
@@ -106,7 +106,7 @@
   <div class="bg-[#eef3f8] py-12">
     <div class="max-w-7xl mx-auto px-4 md:flex md:items-stretch md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/support_maintenance/service-4.webp') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/support_maintenance/service-4.webp') }}?v={{ filemtime(public_path('assets/images/support_maintenance/service-4.webp')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2 flex flex-col justify-center h-full">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">

@@ -46,7 +46,7 @@
 <section class="bg-white relative py-20 px-4">
   <!-- Background Map -->
      <div class="absolute inset-0 z-0">
-      <img src="{{ asset('assets/images/map.png') }}" alt="Map Background"
+      <img src="{{ asset('assets/images/map.png') }}?v={{ filemtime(public_path('assets/images/map.png')) }}" alt="Map Background" loading="lazy" decoding="async"
            class="w-full h-full object-contain opacity-95" />
     </div>
 
@@ -278,7 +278,7 @@
             <div class="bg-[#eef3f8] p-3 rounded-lg">
            
                
-            <img src="{{ asset('assets/images/client-success.gif') }}" alt="Like Icon" class="w-32 h-16 object-contain" />
+            <img src="{{ asset('assets/images/client-success.gif') }}?v={{ filemtime(public_path('assets/images/client-success.gif')) }}" alt="Like Icon" class="w-32 h-16 object-contain" loading="lazy" decoding="async" />
          
             </div>
             <div>
@@ -296,7 +296,7 @@
 
           <div class="flex items-start gap-4">
             <div class="bg-[#eef3f8] p-3 rounded-lg">
-              <img src="{{ asset('assets/images/ongoing-development.gif') }}" alt="Like Icon" class="w-32 h-16 object-contain" />
+              <img src="{{ asset('assets/images/ongoing-development.gif') }}?v={{ filemtime(public_path('assets/images/ongoing-development.gif')) }}" alt="Like Icon" class="w-32 h-16 object-contain" loading="lazy" decoding="async" />
             </div>
             <div>
               <h4 class="font-semibold text-lg text-gray-900">Ongoing Development</h4>
@@ -313,7 +313,7 @@
 
           <div class="flex items-start gap-4">
             <div class="bg-[#eef3f8] p-3 rounded-lg">
-               <img src="{{ asset('assets/images/mindset.gif') }}" alt="Like Icon" class="w-32 h-16 object-contain" />
+               <img src="{{ asset('assets/images/mindset.gif') }}?v={{ filemtime(public_path('assets/images/mindset.gif')) }}" alt="Like Icon" class="w-32 h-16 object-contain" loading="lazy" decoding="async" />
             </div>
             <div>
               <h4 class="font-semibold text-lg text-gray-900">Agile Mindset</h4>
@@ -397,7 +397,7 @@
 
     <!-- Image -->
     <div class="w-full lg:w-1/2 flex justify-center">
-      <img src="{{ asset('assets/images/about_prince_it_solutions.webp') }}" alt="Team Working Illustration" class="w-full max-w-md">
+      <img src="{{ asset('assets/images/about_prince_it_solutions.webp') }}?v={{ filemtime(public_path('assets/images/about_prince_it_solutions.webp')) }}" alt="Team Working Illustration" class="w-full max-w-md" loading="lazy" decoding="async">
      
     </div>
 
@@ -473,7 +473,7 @@
         <!-- Slide 1 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6">
-            <img src="{{ asset('assets/images/client/images_1.jpeg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/images_1.jpeg') }}?v={{ filemtime(public_path('assets/images/client/images_1.jpeg')) }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md" loading="lazy" decoding="async">
             <p class="text-gray-800 max-w-2xl">
               Great developer and understanding and very honest person to work with, he will make sure you are happy before taking your money. Worth giving a try to this man, would work again.
             </p>
@@ -487,7 +487,7 @@
         <!-- Slide 2 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6">
-            <img src="{{ asset('assets/images/client/images_2.jpeg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/images_2.jpeg') }}?v={{ filemtime(public_path('assets/images/client/images_2.jpeg')) }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md" loading="lazy" decoding="async">
             <p class="text-gray-800 max-w-2xl">
               A wonderful experience! Super professional and kind. Always delivers on time. Would recommend to anyone needing quality work.
             </p>
@@ -501,7 +501,7 @@
         <!-- Slide 3 -->
         <div class="swiper-slide">
           <div class="flex flex-col items-center space-y-6">
-            <img src="{{ asset('assets/images/client/testimonial-2.jpg') }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md">
+            <img src="{{ asset('assets/images/client/testimonial-2.jpg') }}?v={{ filemtime(public_path('assets/images/client/testimonial-2.jpg')) }}" alt="Client" class="w-24 h-24 rounded-full border-4 border-white shadow-md" loading="lazy" decoding="async">
             <p class="text-gray-800 max-w-2xl">
               Very supportive and always available to help. Delivered on time and went the extra mile.
             </p>
@@ -515,10 +515,10 @@
 
       <!-- Custom Arrows -->
       <div class="swiper-button-prev absolute top-1/2 left-0 transform -translate-y-1/2 z-10">
-        <img src="{{ asset('assets/images/ourclient/arrow-left.svg') }}" alt="Prev" class="h-10 w-10 ml-4 opacity-100 hover:opacity-100 transition duration-300">
+        <img src="{{ asset('assets/images/ourclient/arrow-left.svg') }}?v={{ filemtime(public_path('assets/images/ourclient/arrow-left.svg')) }}" alt="Prev" class="h-10 w-10 ml-4 opacity-100 hover:opacity-100 transition duration-300" loading="lazy" decoding="async">
       </div>
       <div class="swiper-button-next absolute top-1/2 right-0 transform -translate-y-1/2 z-10">
-        <img src="{{ asset('assets/images/ourclient/arrow-right.svg') }}" alt="Next" class="h-10 w-10 mr-4 opacity-100 hover:opacity-100 transition duration-300">
+        <img src="{{ asset('assets/images/ourclient/arrow-right.svg') }}?v={{ filemtime(public_path('assets/images/ourclient/arrow-right.svg')) }}" alt="Next" class="h-10 w-10 mr-4 opacity-100 hover:opacity-100 transition duration-300" loading="lazy" decoding="async">
       </div>
 
       <!-- Pagination Dots -->

@@ -16,27 +16,27 @@
   <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
     <!-- Card 1 -->
     <div class="bg-white rounded-xl shadow-md overflow-hidden">
-      <img src="{{ asset('assets/images/case_study/case-study-1.webp') }}" alt="Design 1" class="w-full object-cover">
+      <img src="{{ asset('assets/images/case_study/case-study-1.webp') }}?v={{ filemtime(public_path('assets/images/case_study/case-study-1.webp')) }}" alt="Design 1" class="w-full object-cover" loading="lazy" decoding="async">
     </div>
 
     <!-- Card 2 -->
     <div class="bg-white rounded-xl shadow-md overflow-hidden">
-      <img src="{{ asset('assets/images/case_study/case-study-2.webp') }}" alt="Web Development" class="w-full object-cover">
+      <img src="{{ asset('assets/images/case_study/case-study-2.webp') }}?v={{ filemtime(public_path('assets/images/case_study/case-study-2.webp')) }}" alt="Web Development" class="w-full object-cover" loading="lazy" decoding="async">
     </div>
 
     <!-- Card 3 -->
     <div class="bg-white rounded-xl shadow-md overflow-hidden">
-      <img src="{{ asset('assets/images/case_study/case-study-3.webp') }}" alt="Laptop Photo" class="w-full object-cover">
+      <img src="{{ asset('assets/images/case_study/case-study-3.webp') }}?v={{ filemtime(public_path('assets/images/case_study/case-study-3.webp')) }}" alt="Laptop Photo" class="w-full object-cover" loading="lazy" decoding="async">
     </div>
 
     <!-- Card 4 -->
     <div class="bg-white rounded-xl shadow-md overflow-hidden">
-      <img src="{{ asset('assets/images/case_study/case-study-4.webp') }}" alt="Web & Mobile" class="w-full object-cover">
+      <img src="{{ asset('assets/images/case_study/case-study-4.webp') }}?v={{ filemtime(public_path('assets/images/case_study/case-study-4.webp')) }}" alt="Web & Mobile" class="w-full object-cover" loading="lazy" decoding="async">
     </div>
 
     <!-- Card 5 -->
     <div class="bg-white rounded-xl shadow-md overflow-hidden">
-      <img src="{{ asset('assets/images/case_study/case-study-5.webp') }}" alt="Portfolio Website" class="w-full object-cover">
+      <img src="{{ asset('assets/images/case_study/case-study-5.webp') }}?v={{ filemtime(public_path('assets/images/case_study/case-study-5.webp')) }}" alt="Portfolio Website" class="w-full object-cover" loading="lazy" decoding="async">
     </div>
 
   

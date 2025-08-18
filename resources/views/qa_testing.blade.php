@@ -14,7 +14,7 @@
 
     <!-- Image Right -->
     <div>
-      <img src="{{ asset('assets/images/qa_testing/qa_testing.png') }}" alt="Maintenance Diagram" class="w-full h-auto object-contain" />
+      <img src="{{ asset('assets/images/qa_testing/qa_testing.png') }}?v={{ filemtime(public_path('assets/images/qa_testing/qa_testing.png')) }}" alt="Maintenance Diagram" class="w-full h-auto object-contain" loading="lazy" decoding="async" />
     </div>
   </div>
 </section>
@@ -37,7 +37,7 @@
   <div class="bg-[#eef3f8] py-12">
     <div class="max-w-7xl mx-auto px-4 md:flex md:items-stretch md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/qa_testing/output-onlinepngtools.png') }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/qa_testing/output-onlinepngtools.png') }}?v={{ filemtime(public_path('assets/images/qa_testing/output-onlinepngtools.png')) }}" alt="E-Commerce" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2 flex flex-col justify-center h-full">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -64,7 +64,7 @@ meticulous research.
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 flex items-center justify-center h-full text-center">
-       <img src="{{ asset('assets/images/qa_testing/mobile_app_testing.png') }}" alt="Custom Website" class="mx-auto w-[100%] rounded-lg object-contain max-h-60" />
+       <img src="{{ asset('assets/images/qa_testing/mobile_app_testing.png') }}?v={{ filemtime(public_path('assets/images/qa_testing/mobile_app_testing.png')) }}" alt="Custom Website" class="mx-auto w-[100%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
@@ -74,7 +74,7 @@ meticulous research.
   <div class="bg-[#eef3f8] py-12">
     <div class="max-w-7xl mx-auto px-4 md:flex md:items-stretch md:justify-between gap-8 text-left">
       <div class="md:w-1/2 mb-8 md:mb-0 flex items-center justify-center h-full text-center">
-        <img src="{{ asset('assets/images/qa_testing/api_testing.png') }}" alt="E-Commerce" class="mx-auto w-[100%] rounded-lg object-contain max-h-60" />
+        <img src="{{ asset('assets/images/qa_testing/api_testing.png') }}?v={{ filemtime(public_path('assets/images/qa_testing/api_testing.png')) }}" alt="E-Commerce" class="mx-auto w-[100%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
       <div class="md:w-1/2 flex flex-col justify-center h-full">
         <h3 class="text-xl md:text-2xl font-semibold text-gray-800 mb-4">
@@ -99,7 +99,7 @@ meticulous research.
         </p>
       </div>
       <div class="md:w-1/2 mt-8 md:mt-0 flex items-center justify-center h-full text-center">
-       <img src="{{ asset('assets/images/qa_testing/testing-5.webp') }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" />
+       <img src="{{ asset('assets/images/qa_testing/testing-5.webp') }}?v={{ filemtime(public_path('assets/images/qa_testing/testing-5.webp')) }}" alt="Custom Website" class="mx-auto w-[50%] rounded-lg object-contain max-h-60" loading="lazy" decoding="async" />
       </div>
     </div>
   </div>
