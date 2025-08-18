@@ -1061,8 +1061,8 @@
         </div>
         <h3 class="font-semibold text-lg mb-1">Chat To Support</h3>
         <p class="text-sm text-gray-600 mb-1">We are here to support.</p>
-        <a href="mailto:Support@princeitsolution.com" class="text-sm font-semibold text-black underline break-words">
-          Support@princeitsolution.com
+        <a href="mailto:support@princeitsolution.com" class="text-sm font-semibold text-black underline break-words">
+          support@princeitsolution.com
         </a>
       </div>
 

@@ -36,8 +36,8 @@
     </div>
     <h3 class="text-lg font-semibold text-gray-800">Chat To Support</h3>
     <p class="text-gray-500 text-sm mt-1">We are here to support.</p>
-    <a href="mailto:Support@princeitsolution.com" class="text-sm font-semibold text-black underline">
-      Support@princeitsolution.com
+    <a href="mailto:support@princeitsolution.com" class="text-sm font-semibold text-black underline">
+      support@princeitsolution.com
     </a>
   </div>
 
