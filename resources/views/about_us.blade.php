@@ -141,7 +141,8 @@
               ? 'flex items-center gap-4 w-full text-left font-semibold text-[#2f4880]' 
               : 'flex items-center gap-4 w-full text-left text-gray-600'">
           <div class="w-10 h-10 rounded-full flex items-center justify-center bg-gray-100">
-            <i class="bi bi-handshake text-xl text-[#2f4880]"></i>
+            {{-- <i class="bi bi-handshake text-xl text-[#2f4880]"></i> --}}
+            <i class="bi bi-hand-thumbs-up text-xl text-[#2f4880]"></i>
           </div>
           Our Commitment
           <i class="bi bi-chevron-right ml-auto text-gray-400"></i>
