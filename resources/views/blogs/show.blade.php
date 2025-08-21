@@ -73,7 +73,7 @@
         <!-- Featured Image -->
         @if($blog->featured_image)
         <div class="mb-12">
-            <div class="relative overflow-hidden rounded-2xl shadow-2xl">
+            <div class="relative overflow-hidden rounded-2xl shadow-2xl w-[90%] mx-auto">
                 <img src="{{ asset($blog->featured_image) }}" 
                      alt="{{ $blog->title }}" 
                      class="w-full h-96 md:h-[650px] object-fill">
