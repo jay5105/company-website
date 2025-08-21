@@ -76,7 +76,7 @@
             <div class="relative overflow-hidden rounded-2xl shadow-2xl">
                 <img src="{{ asset($blog->featured_image) }}" 
                      alt="{{ $blog->title }}" 
-                     class="w-full h-96 md:h-[500px] object-cover">
+                     class="w-full h-96 md:h-[650px] object-fill">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent"></div>
             </div>
         </div>

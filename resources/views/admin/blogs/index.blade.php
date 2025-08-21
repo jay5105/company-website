@@ -109,7 +109,7 @@
                             <!-- Blog Image -->
                             <div class="relative">
                                 <img src="{{ asset($blog->featured_image) }}" alt="{{ $blog->title }}" class="w-full h-48 object-cover rounded-t-xl">
-                                <div class="absolute top-3 right-3">
+                                <div class="absolute bottom-3 right-3">
                                     <span class="px-3 py-1 text-xs font-semibold rounded-full {{ $blog->status === 'published' ? 'bg-green-100 text-green-800' : 'bg-yellow-100 text-yellow-800' }}">
                                         {{ ucfirst($blog->status) }}
                                     </span>
