@@ -989,7 +989,7 @@
               Great developer and understanding and very honest person to work with, he will make sure you are happy before taking your money. Worth giving a try to this man, would work again.
             </p>
             <div>
-              <h4 class="text-lg font-semibold">Lorem Ipsum</h4>
+              <h4 class="text-lg font-semibold">Sarah Williams</h4>
               <p class="text-sm text-gray-500">US</p>
             </div>
           </div>
