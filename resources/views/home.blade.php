@@ -1096,4 +1096,7 @@
     </div>
   </div>
 </section>
+
+@include('partials.faq-section')
+
 @endsection

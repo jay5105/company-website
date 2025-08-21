@@ -4,7 +4,6 @@ namespace App\Console\Commands;
 
 use Illuminate\Console\Command;
 use App\Models\Blog;
-use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Facades\File;
 
 class GenerateSitemap extends Command
@@ -16,65 +15,174 @@ class GenerateSitemap extends Command
     {
         $this->info('Generating sitemap...');
 
-        $sitemap = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
-        $sitemap .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
+        $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
+        $xml .= '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">' . "\n";
 
-        // Static pages
+        // Static pages with high priority
         $staticPages = [
-            '' => '1.0',
-            'about' => '0.8',
-            'web/web-development' => '0.8',
-            'web/agile-method' => '0.7',
-            'web/case-study' => '0.7',
-            'app/case-study' => '0.7',
-            'app/agile-method' => '0.7',
-            'app/mobile-app' => '0.8',
-            'services/uiux-design' => '0.8',
-            'services/support-maintenance' => '0.7',
-            'testing-services' => '0.8',
-            'digital-marketing' => '0.8',
-            'cloud-devops' => '0.8',
-            'blogs' => '0.9',
-            'contact' => '0.6'
+            [
+                'url' => 'https://princeitsolution.com',
+                'priority' => '1.0',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/prince_it_solution.png'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/about',
+                'priority' => '0.8',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/about_prince_it_solutions.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/web/web-development',
+                'priority' => '0.9',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/services/service-web-development.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/app/mobile-app',
+                'priority' => '0.9',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/services/service-mobile-app.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/services/uiux-design',
+                'priority' => '0.8',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/services/service-ui-ux-design.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/digital-marketing',
+                'priority' => '0.8',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/services/service-digital-marketing.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/cloud-devops',
+                'priority' => '0.8',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/cloud_devops/DevOps.png'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/testing-services',
+                'priority' => '0.8',
+                'changefreq' => 'weekly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/qa_testing/QA & Testing.png'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/services/support-maintenance',
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/support_maintenance/maintenance_support.png'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/web/agile-method',
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/agile-method-1.jpg'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/web/case-study',
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/case_study/case-study-1.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/app/case-study',
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/case-study-app-1.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/app/agile-method',
+                'priority' => '0.7',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/app-agile.webp'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/blogs',
+                'priority' => '0.9',
+                'changefreq' => 'daily',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/prince_it_solution.png'
+            ],
+            [
+                'url' => 'https://princeitsolution.com/contact',
+                'priority' => '0.6',
+                'changefreq' => 'monthly',
+                'lastmod' => now()->toISOString(),
+                'image' => 'https://princeitsolution.com/assets/images/contact/Contact.png'
+            ]
         ];
 
-        foreach ($staticPages as $page => $priority) {
-            $sitemap .= $this->generateUrlElement(URL::to($page), $priority);
+        // Add static pages
+        foreach ($staticPages as $page) {
+            $xml .= $this->generateUrlEntry($page);
         }
 
-        // Blog posts
-        $blogs = Blog::where('status', 'published')->get();
+        // Add blog posts
+        $blogs = Blog::where('status', 'published')
+                    ->orderBy('published_at', 'desc')
+                    ->get();
+
         foreach ($blogs as $blog) {
-            $sitemap .= $this->generateUrlElement(
-                URL::to("blog/{$blog->slug}"),
-                '0.7',
-                $blog->updated_at
-            );
+            $imageUrl = $blog->featured_image 
+                ? 'https://princeitsolution.com/uploads/blogs/' . $blog->featured_image
+                : 'https://princeitsolution.com/assets/images/prince_it_solution.png';
+
+            $page = [
+                'url' => 'https://princeitsolution.com/blog/' . $blog->slug,
+                'priority' => '0.7',
+                'changefreq' => 'weekly',
+                'lastmod' => $blog->updated_at->toISOString(),
+                'image' => $imageUrl,
+                'title' => $blog->title
+            ];
+
+            $xml .= $this->generateUrlEntry($page);
         }
 
-        $sitemap .= '</urlset>';
+        $xml .= '</urlset>';
 
-        // Save sitemap
-        File::put(public_path('sitemap.xml'), $sitemap);
+        // Write to file
+        File::put(public_path('sitemap.xml'), $xml);
 
-        $this->info('Sitemap generated successfully at: ' . public_path('sitemap.xml'));
+        $this->info('Sitemap generated successfully!');
+        $this->info('Total URLs: ' . (count($staticPages) + $blogs->count()));
     }
 
-    private function generateUrlElement($url, $priority = '0.5', $lastmod = null)
+    private function generateUrlEntry($page)
     {
-        $element = "  <url>\n";
-        $element .= "    <loc>{$url}</loc>\n";
+        $xml = '  <url>' . "\n";
+        $xml .= '    <loc>' . $page['url'] . '</loc>' . "\n";
+        $xml .= '    <lastmod>' . $page['lastmod'] . '</lastmod>' . "\n";
+        $xml .= '    <changefreq>' . $page['changefreq'] . '</changefreq>' . "\n";
+        $xml .= '    <priority>' . $page['priority'] . '</priority>' . "\n";
         
-        if ($lastmod) {
-            $element .= "    <lastmod>{$lastmod->toISOString()}</lastmod>\n";
-        } else {
-            $element .= "    <lastmod>" . now()->toISOString() . "</lastmod>\n";
+        // Add image if available
+        if (isset($page['image'])) {
+            $xml .= '    <image:image>' . "\n";
+            $xml .= '      <image:loc>' . $page['image'] . '</image:loc>' . "\n";
+            if (isset($page['title'])) {
+                $xml .= '      <image:title>' . htmlspecialchars($page['title']) . '</image:title>' . "\n";
+            }
+            $xml .= '    </image:image>' . "\n";
         }
         
-        $element .= "    <changefreq>weekly</changefreq>\n";
-        $element .= "    <priority>{$priority}</priority>\n";
-        $element .= "  </url>\n";
+        $xml .= '  </url>' . "\n";
         
-        return $element;
+        return $xml;
     }
 }

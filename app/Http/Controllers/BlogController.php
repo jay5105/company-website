@@ -20,14 +20,12 @@ class BlogController extends Controller
         // Get related articles with improved logic
         $relatedBlogs = $this->getRelatedBlogs($blog);
         
-        // Set dynamic title and description for SEO
-        $pageTitle = $blog->title . ' | Prince IT Solution';
-        $pageDescription = $blog->excerpt ?? substr(strip_tags($blog->content), 0, 160) . '...';
-        
-        // Add structured data for blog post
-        $structuredData = \App\Helpers\SeoHelper::getBlogStructuredData($blog);
-        
-        return view('blogs.show', compact('blog', 'relatedBlogs', 'pageTitle', 'pageDescription', 'structuredData'));
+        return view('blogs.show', compact('blog', 'relatedBlogs'));
+    }
+
+    public function getBlogBySlug($slug)
+    {
+        return Blog::where('slug', $slug)->first();
     }
 
     private function getRelatedBlogs($currentBlog)

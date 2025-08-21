@@ -1,0 +1,14 @@
+# Put this in your document root's .htaccess (e.g., public_html/.htaccess)
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Route everything to public/ (Laravel style or similar)
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Restrict access to /admin
+<If "%{REQUEST_URI} =~ m#^/admin#">
+    <RequireAll>
+        Require ip 49.36.81.172
+    </RequireAll>
+</If>

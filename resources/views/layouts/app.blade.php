@@ -12,31 +12,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}</title>
+    <title>{{ $pageTitle ?? 'Prince IT Solution - Leading Web & Mobile App Development Company | Custom Software Solutions' }}</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
-    <meta name="keywords" content="Best Software Agency | IT solutions | top it company | website development company | Indian development app creator team | Best software development company | it company near me" />
+    <meta name="description" content="{{ $pageDescription ?? 'Prince IT Solution offers comprehensive IT services including web development, mobile app development, UI/UX design, digital marketing, cloud solutions, and software testing. Get custom software solutions for your business.' }}" />
+    <meta name="keywords" content="{{ $keywords ?? 'IT company, software development, web development, mobile app development, digital marketing, IT services, custom software, technology solutions' }}" />
     <meta name="author" content="Prince IT Solution" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <meta name="revisit-after" content="7 days" />
+    <meta name="language" content="English" />
+    <meta name="geo.region" content="IN" />
+    <meta name="geo.placename" content="India" />
     
     <!-- Canonical URL -->
     <link rel="canonical" href="{{ $canonicalUrl ?? URL::current() }}" />
     
-    <!-- Open Graph meta tags for LinkedIn -->
-    <meta property="og:title" content="{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}" />
-    <meta property="og:description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
-    <meta property="og:image" content="https://princeitsolution.com/assets/images/prince_it_solution.png" />
-    <meta property="og:url" content="https://princeitsolution.com" />
+    <!-- Open Graph meta tags for social media -->
+    <meta property="og:title" content="{{ $pageTitle ?? 'Prince IT Solution - Leading Web & Mobile App Development Company | Custom Software Solutions' }}" />
+    <meta property="og:description" content="{{ $pageDescription ?? 'Prince IT Solution offers comprehensive IT services including web development, mobile app development, UI/UX design, digital marketing, cloud solutions, and software testing. Get custom software solutions for your business.' }}" />
+    <meta property="og:image" content="{{ $ogImage ?? 'https://princeitsolution.com/assets/images/prince_it_solution.png' }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="{{ $canonicalUrl ?? URL::current() }}" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Prince IT Solution" />
+    <meta property="og:locale" content="en_US" />
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}" />
-    <meta name="twitter:description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
-    <meta name="twitter:image" content="https://princeitsolution.com/assets/images/prince_it_solution.png" />
+    <meta name="twitter:title" content="{{ $pageTitle ?? 'Prince IT Solution - Leading Web & Mobile App Development Company | Custom Software Solutions' }}" />
+    <meta name="twitter:description" content="{{ $pageDescription ?? 'Prince IT Solution offers comprehensive IT services including web development, mobile app development, UI/UX design, digital marketing, cloud solutions, and software testing. Get custom software solutions for your business.' }}" />
+    <meta name="twitter:image" content="{{ $twitterImage ?? 'https://princeitsolution.com/assets/images/prince_it_solution.png' }}" />
+    <meta name="twitter:site" content="@princeitsolution" />
+    <meta name="twitter:creator" content="@princeitsolution" />
     
     @yield('meta')
     
@@ -110,6 +118,7 @@
 
     @include('partials.header')
 
+    @include('partials.breadcrumbs')
 
     <main>
         
@@ -123,6 +132,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="{{ asset('assets/js/script.js') }}"></script>
     <script src="{{ asset('assets/js/image-optimizer.js') }}"></script>
+    <script src="{{ asset('assets/js/seo-optimizer.js') }}"></script>
     
     <!-- Image Lazy Loading and Optimization Script -->
     <script>

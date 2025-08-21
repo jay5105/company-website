@@ -1,0 +1,102 @@
+{
+  "name": "Prince IT Solution - Web & Mobile App Development Company",
+  "short_name": "Prince IT",
+  "description": "Professional IT services including web development, mobile app development, UI/UX design, digital marketing, and custom software solutions.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["business", "productivity", "technology"],
+  "icons": [
+    {
+      "src": "/assets/images/favicon/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/images/favicon/android-chrome-384x384.png",
+      "sizes": "384x384",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/assets/images/favicon/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/images/favicon/favicon-16x16.png",
+      "sizes": "16x16",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Web Development",
+      "short_name": "Web Dev",
+      "description": "Professional web development services",
+      "url": "/web/web-development",
+      "icons": [
+        {
+          "src": "/assets/images/services/service-web-development.webp",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Mobile App Development",
+      "short_name": "Mobile App",
+      "description": "iOS and Android app development services",
+      "url": "/app/mobile-app",
+      "icons": [
+        {
+          "src": "/assets/images/services/service-mobile-app.webp",
+          "sizes": "96x96"
+        }
+      ]
+    },
+    {
+      "name": "Contact Us",
+      "short_name": "Contact",
+      "description": "Get in touch with our team",
+      "url": "/contact",
+      "icons": [
+        {
+          "src": "/assets/images/contact/Contact.png",
+          "sizes": "96x96"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/assets/images/1/mockup.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Prince IT Solution Homepage"
+    },
+    {
+      "src": "/assets/images/2/mockup.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Prince IT Solution Mobile View"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

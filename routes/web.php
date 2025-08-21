@@ -3,39 +3,110 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\BlogController;
 use App\Http\Controllers\ContactController;
+use App\Http\Controllers\SeoController;
 use App\Http\Controllers\Admin\BlogController as AdminBlogController;
 use App\Http\Controllers\Admin\AuthController as AdminAuthController;
 use Illuminate\Http\Request;
 
 
-Route::view('/', 'home')->name('home');
-Route::view('/about', 'about_us')->name('about');
-Route::view('/web/web-development', 'services.web_development')->name('services.web');
-Route::view('/web/agile-method', 'services.agile_method')->name('services.agile');
-Route::view('/web/case-study', 'services.case_study')->name('services.case');
+// Home page with SEO
+Route::get('/', function () {
+    SeoController::shareSeoData('home');
+    return view('home');
+})->name('home');
 
+// About page with SEO
+Route::get('/about', function () {
+    SeoController::shareSeoData('about');
+    return view('about_us');
+})->name('about');
 
-Route::view('/app/case-study', 'services.case_study_app')->name('app.case');
+// Web Development services with SEO
+Route::get('/web/web-development', function () {
+    SeoController::shareSeoData('services.web');
+    return view('services.web_development');
+})->name('services.web');
 
-Route::view('/app/agile-method', 'services.agile_app_method')->name('app.app_agile');
+Route::get('/web/agile-method', function () {
+    SeoController::shareSeoData('services.agile');
+    return view('services.agile_method');
+})->name('services.agile');
 
-Route::view('/app/mobile-app', 'services.app_development')->name('services.app');
-Route::view('/services/uiux-design', 'services.ui_and_ux')->name('services.uiux');
+Route::get('/web/case-study', function () {
+    SeoController::shareSeoData('services.case');
+    return view('services.case_study');
+})->name('services.case');
 
-Route::view('/services/support-maintenance', 'services.support_maintenance')->name('services.support');
+// Mobile App services with SEO
+Route::get('/app/case-study', function () {
+    SeoController::shareSeoData('app.case');
+    return view('services.case_study_app');
+})->name('app.case');
 
+Route::get('/app/agile-method', function () {
+    SeoController::shareSeoData('app.app_agile');
+    return view('services.agile_app_method');
+})->name('app.app_agile');
 
-Route::view('/testing-services', 'qa_testing')->name('qa_testing');
+Route::get('/app/mobile-app', function () {
+    SeoController::shareSeoData('services.app');
+    return view('services.app_development');
+})->name('services.app');
 
-Route::view('/digital-marketing', 'digital_marketing')->name('marketing');
-Route::view('cloud-devops', 'cloud_devops')->name('cloud');
+// UI/UX Design services with SEO
+Route::get('/services/uiux-design', function () {
+    SeoController::shareSeoData('services.uiux');
+    return view('services.ui_and_ux');
+})->name('services.uiux');
 
-// Blog routes
-Route::get('/blogs', [BlogController::class, 'index'])->name('blog');
-Route::get('/blog/{slug}', [BlogController::class, 'show'])->name('blog.details');
+// Support & Maintenance services with SEO
+Route::get('/services/support-maintenance', function () {
+    SeoController::shareSeoData('services.support');
+    return view('services.support_maintenance');
+})->name('services.support');
 
-// Contact routes
-Route::get('/contact', [ContactController::class, 'index'])->name('contact');
+// QA Testing services with SEO
+Route::get('/testing-services', function () {
+    SeoController::shareSeoData('qa_testing');
+    return view('qa_testing');
+})->name('qa_testing');
+
+// Digital Marketing services with SEO
+Route::get('/digital-marketing', function () {
+    SeoController::shareSeoData('marketing');
+    return view('digital_marketing');
+})->name('marketing');
+
+// Cloud & DevOps services with SEO
+Route::get('/cloud-devops', function () {
+    SeoController::shareSeoData('cloud');
+    return view('cloud_devops');
+})->name('cloud');
+
+// Blog routes with SEO
+Route::get('/blogs', function () {
+    SeoController::shareSeoData('blog');
+    return app(BlogController::class)->index();
+})->name('blog');
+
+Route::get('/blog/{slug}', function ($slug) {
+    $blogController = app(BlogController::class);
+    $blog = $blogController->getBlogBySlug($slug);
+    
+    if (!$blog) {
+        abort(404);
+    }
+    
+    SeoController::shareSeoData('blog.details', ['blog' => $blog]);
+    return $blogController->show($slug);
+})->name('blog.details');
+
+// Contact routes with SEO
+Route::get('/contact', function () {
+    SeoController::shareSeoData('contact');
+    return app(ContactController::class)->index();
+})->name('contact');
+
 Route::post('/contact', [ContactController::class, 'store'])->name('contact.store');
 
 // 404 Error Page Route

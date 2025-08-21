@@ -1,17 +1,64 @@
 User-agent: *
 Allow: /
 
-# Disallow admin areas
+# Disallow admin and sensitive areas
 Disallow: /admin/
 Disallow: /storage/
 Disallow: /vendor/
+Disallow: /bootstrap/
+Disallow: /config/
+Disallow: /database/
+Disallow: /resources/
+Disallow: /routes/
+Disallow: /tests/
+Disallow: /app/
+Disallow: /node_modules/
+Disallow: /composer.json
+Disallow: /composer.lock
+Disallow: /package.json
+Disallow: /package-lock.json
+Disallow: /vite.config.js
+Disallow: /webpack.mix.js
+Disallow: /phpunit.xml
+Disallow: /.env
+Disallow: /.git/
+Disallow: /.gitignore
+Disallow: /README.md
 
 # Allow important files
 Allow: /sitemap.xml
 Allow: /robots.txt
+Allow: /favicon.ico
+Allow: /assets/
+Allow: /uploads/
 
 # Sitemap location
 Sitemap: https://princeitsolution.com/sitemap.xml
 
-# Crawl delay (optional)
+# Crawl delay for better server performance
 Crawl-delay: 1
+
+# Additional directives for better SEO
+# Block specific file types that don't need indexing
+Disallow: /*.pdf$
+Disallow: /*.doc$
+Disallow: /*.docx$
+Disallow: /*.xls$
+Disallow: /*.xlsx$
+Disallow: /*.ppt$
+Disallow: /*.pptx$
+Disallow: /*.zip$
+Disallow: /*.rar$
+Disallow: /*.tar$
+Disallow: /*.gz$
+
+# Allow search engines to access CSS and JS files
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+Allow: /*.ico$
