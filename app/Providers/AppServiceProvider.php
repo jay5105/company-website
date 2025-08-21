@@ -4,6 +4,7 @@ namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
 use Illuminate\Support\Facades\Blade;
+use App\Helpers\TitleHelper;
 
 class AppServiceProvider extends ServiceProvider
 {
@@ -23,6 +24,12 @@ class AppServiceProvider extends ServiceProvider
         // Custom Blade directive for optimized images with lazy loading and caching
         Blade::directive('optimizedImage', function ($expression) {
             return "<?php echo \App\Helpers\ImageOptimizer::render($expression); ?>";
+        });
+        
+        // Share title helper with all views
+        view()->composer('*', function ($view) {
+            $view->with('pageTitle', TitleHelper::getPageTitle());
+            $view->with('pageDescription', TitleHelper::getPageDescription());
         });
     }
 }

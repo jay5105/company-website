@@ -12,18 +12,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>Your Trusted Partner for Indian IT Excellence | Prince IT Solution</title>
+    <title>{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}</title>
     
     <!-- SEO Meta Tags -->
-    <meta name="description" content="IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting." />
+    <meta name="description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
     <meta name="keywords" content="Best Software Agency | IT solutions | top it company | website development company | Indian development app creator team | Best software development company | it company near me" />
     <meta name="author" content="Prince IT Solution" />
     <meta name="robots" content="index, follow" />
     <meta name="revisit-after" content="7 days" />
     
     <!-- Open Graph meta tags for LinkedIn -->
-    <meta property="og:title" content="Your Trusted Partner for Indian IT Excellence | Prince IT Solution" />
-    <meta property="og:description" content="IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting." />
+    <meta property="og:title" content="{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}" />
+    <meta property="og:description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
     <meta property="og:image" content="https://princeitsolution.com/assets/images/prince_it_solution.png" />
     <meta property="og:url" content="https://princeitsolution.com" />
     <meta property="og:type" content="website" />
@@ -31,8 +31,8 @@
     
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Your Trusted Partner for Indian IT Excellence | Prince IT Solution" />
-    <meta name="twitter:description" content="IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting." />
+    <meta name="twitter:title" content="{{ $pageTitle ?? 'Your Trusted Partner for Indian IT Excellence | Prince IT Solution' }}" />
+    <meta name="twitter:description" content="{{ $pageDescription ?? 'IT services from Prince IT Solution: CMS, LMS, ECommerce, Laravel, Node.js, React, accounting software, booking systems, UI/UX design, and consulting.' }}" />
     <meta name="twitter:image" content="https://princeitsolution.com/assets/images/prince_it_solution.png" />
     
     @yield('meta')
