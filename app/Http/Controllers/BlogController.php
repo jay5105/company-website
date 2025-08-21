@@ -24,7 +24,10 @@ class BlogController extends Controller
         $pageTitle = $blog->title . ' | Prince IT Solution';
         $pageDescription = $blog->excerpt ?? substr(strip_tags($blog->content), 0, 160) . '...';
         
-        return view('blogs.show', compact('blog', 'relatedBlogs', 'pageTitle', 'pageDescription'));
+        // Add structured data for blog post
+        $structuredData = \App\Helpers\SeoHelper::getBlogStructuredData($blog);
+        
+        return view('blogs.show', compact('blog', 'relatedBlogs', 'pageTitle', 'pageDescription', 'structuredData'));
     }
 
     private function getRelatedBlogs($currentBlog)

@@ -1,2 +1,17 @@
 User-agent: *
-Disallow:
+Allow: /
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /storage/
+Disallow: /vendor/
+
+# Allow important files
+Allow: /sitemap.xml
+Allow: /robots.txt
+
+# Sitemap location
+Sitemap: https://princeitsolution.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
