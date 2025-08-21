@@ -91,7 +91,7 @@
                 {{ ucfirst($blog->status) }}
             </div>
             
-            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 leading-tight">
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 mb-8 leading-tight w-[90%] mx-auto">
                 {{ $blog->title }}
             </h1>
             
